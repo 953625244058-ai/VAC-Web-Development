@@ -1,0 +1,297 @@
+# MASTER PROMPT – FULL STACK ROCK PAPER SCISSORS GAME
+
+I have an existing React application called **RPS ARENA – Rock Paper Scissors Game**. I am providing my existing `App.jsx` source code.
+
+I want you to transform my existing application into a **complete, fully functional Full Stack Web Application with Frontend, Backend, Database, Authentication, and Multiplayer Features.**
+
+Do not create just a UI design or frontend demo. Build a complete working application.
+
+## 1. TECHNOLOGY STACK
+
+Use the following technologies:
+
+- Frontend: React.js
+- UI Styling: CSS / Tailwind CSS
+- Backend: Node.js
+- Backend Framework: Express.js
+- Database: Firebase Firestore
+- Authentication: Firebase Authentication
+- Real-time Multiplayer: Firebase Realtime Database or Firestore real-time listeners
+- API Communication: REST API using HTTP requests
+- Animations: CSS animations and React
+- Sound Effects: Web Audio API
+
+## 2. EXISTING GAME FEATURES
+
+Preserve all features from my existing React application:
+
+- Rock, Paper, Scissors gameplay
+- Player vs Computer Bot
+- Best of 5 game mode (first to 3 wins)
+- Dark Mode and Light Mode
+- Scoreboard (Wins, Losses, Draws)
+- Win Percentage
+- Game History
+- Restart Game
+- Rock sound effect
+- Paper cutting/rustling sound
+- Scissors snipping sound
+- Player winning sound
+- Bot winning sound
+- Star cursor animation
+- Tiny stars breaking when clicking
+- Celebration animations
+- Responsive user interface
+
+Do not remove any existing functionality.
+
+## 3. FRONTEND FEATURES
+
+Create a professional gaming website with the following pages:
+
+### Home Page
+- Beautiful modern gaming UI
+- RPS ARENA title
+- Play Game button
+- Login and Register buttons
+- Animated background
+- Game rules
+- Responsive design for mobile, tablet, and desktop
+
+### Login Page
+- Email and password authentication
+- Google Login
+- Forgot Password
+- Form validation
+- Error messages
+
+### Registration Page
+- Username
+- Email
+- Password
+- Confirm Password
+- Profile creation
+- Firebase Authentication
+
+### Game Page
+- Player vs Bot
+- Player vs Player Multiplayer
+- Rock, Paper, Scissors buttons
+- Live scoreboard
+- Game results
+- Sound effects
+- Animations
+- Restart and Exit buttons
+
+### Dashboard
+- Total Games Played
+- Total Wins
+- Total Losses
+- Total Draws
+- Win Rate
+- Recent Game History
+- Player Profile
+- Leaderboard
+
+### Leaderboard
+- Rank players based on wins
+- Display username
+- Total wins
+- Win percentage
+- Real-time leaderboard updates
+
+### Profile Page
+- Username
+- Email
+- Profile picture
+- Statistics
+- Game history
+- Logout
+
+## 4. BACKEND FEATURES
+
+Create a complete Node.js and Express.js backend.
+
+Create REST API endpoints for:
+
+- User profile
+- Game session
+- Game result
+- Score management
+- Game history
+- Leaderboard
+- Multiplayer room management
+
+Example endpoints:
+
+POST /api/game/play
+
+POST /api/game/result
+
+GET /api/game/history
+
+GET /api/user/profile
+
+GET /api/leaderboard
+
+POST /api/multiplayer/create-room
+
+POST /api/multiplayer/join-room
+
+GET /api/multiplayer/room/:roomId
+
+The backend must validate the game results and manage the score securely.
+
+Do not trust the frontend to decide the final result of a game.
+
+## 5. MULTIPLAYER FEATURE
+
+Implement a real-time multiplayer game.
+
+Features:
+
+- Create Room
+- Join Room
+- Generate Room ID
+- Share Room ID with friends
+- Player 1 and Player 2
+- Both players select their moves
+- Hide each player's move until both players have selected
+- Reveal moves simultaneously
+- Calculate winner
+- Update scores in real time
+- First to 3 wins
+- Rematch button
+- Leave Room button
+- Waiting for opponent screen
+
+Use Firebase real-time synchronization.
+
+Do not simulate multiplayer using a computer bot.
+
+## 6. DATABASE STRUCTURE
+
+Use Firebase Firestore.
+
+Create suitable collections:
+
+users
+games
+gameHistory
+leaderboard
+multiplayerRooms
+
+Each user should have:
+
+- userId
+- username
+- email
+- profilePicture
+- totalWins
+- totalLosses
+- totalDraws
+- totalGames
+- winPercentage
+- createdAt
+
+Save game history permanently in the database.
+
+The scoreboard and leaderboard should retrieve actual database data.
+
+## 7. UI DESIGN
+
+Create a premium gaming interface.
+
+Design requirements:
+
+- Dark purple and blue gaming theme
+- Neon glow effects
+- Glassmorphism cards
+- Smooth animations
+- Attractive buttons
+- Modern dashboard
+- Animated game cards
+- Responsive layout
+- Professional typography
+- Beautiful login and register forms
+
+Keep my existing star cursor and sound effects.
+
+## 8. SECURITY
+
+Implement:
+
+- Firebase Authentication
+- Protected routes
+- Secure API validation
+- Firebase security rules
+- Environment variables
+- Password security through Firebase Authentication
+- Prevent unauthorized score modifications
+- Prevent users from modifying other users' game history
+- Validate multiplayer room access
+
+Never expose Firebase Admin credentials or secret API keys in frontend code.
+
+## 9. COMPLETE PROJECT STRUCTURE
+
+Generate the entire project with a clear folder structure.
+
+Example:
+
+client/
+  src/
+    components/
+    pages/
+    services/
+    hooks/
+    styles/
+    App.jsx
+    main.jsx
+
+server/
+  routes/
+  controllers/
+  middleware/
+  services/
+  config/
+  server.js
+
+Also include:
+
+- package.json for frontend
+- package.json for backend
+- Firebase configuration
+- .env.example
+- Firestore security rules
+- API integration
+- All required source code files
+
+## 10. IMPORTANT REQUIREMENTS
+
+1. Use my uploaded `App.jsx` as the original source code.
+2. Preserve all existing game features and animations.
+3. Integrate the frontend with the real backend.
+4. Connect Firebase Authentication and Firestore.
+5. Do not use dummy data for the leaderboard, game history, or user profile.
+6. Do not create non-functional buttons.
+7. Do not leave TODO comments or incomplete functions.
+8. Generate all necessary source code.
+9. Fix all compilation errors.
+10. Make the application fully responsive.
+11. Explain where each file should be created.
+12. Provide the exact commands to install and run the frontend and backend.
+13. Explain how to configure Firebase.
+14. Make the application ready for deployment.
+
+## FINAL TASK
+
+Build the complete RPS ARENA full-stack gaming application using my uploaded React code.
+
+Start by analyzing my existing `App.jsx`.
+
+Then create the complete frontend, backend, database integration, authentication, multiplayer functionality, and deployment instructions.
+
+Do not stop after creating the frontend UI.
+
+I want a complete working application that I can run locally and deploy online.
